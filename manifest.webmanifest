@@ -1,0 +1,19 @@
+{
+  "id": "/Stay-in-control-final/",
+  "name": "STAY IN CONTROL",
+  "short_name": "Stay Control",
+  "description": "A private personal life-management dashboard for habits, goals, focus, finance and journaling.",
+  "start_url": "/Stay-in-control-final/",
+  "scope": "/Stay-in-control-final/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f4f6f5",
+  "theme_color": "#183e34",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
